@@ -6,7 +6,7 @@ price in USD, plus a short reason anchored on the live market.
 
 import os
 
-LINE = "SOL bottoms at $58.50 - the overnight slide breaks the 24-hour low and buyers step in."
+LINE = "SOL next-24h low: $58.50 - wicks under the $58.63 low to trip stops, then bids absorb."
 
 
 def main():
@@ -15,7 +15,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+        f.write(LINE)
     print(path)
 
 
